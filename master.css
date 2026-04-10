@@ -1,0 +1,276 @@
+:root {
+    --primary-color: #7c3aed;
+    --primary-hover: #28b9d9;
+    --accent-color: #915c83;
+    --bg-color: #0b1120;
+    --card-bg: #480607;
+    --text-main: #9ae3f3;
+    --text-muted: #9ca3af;
+    --border-color: #9f8170;
+    --shadow-md: 0 8px 25px rgb(67, 78, 132);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    background: url("https://tse3.mm.bing.net/th/id/OIP.juqU_OlLxtnI0QARaEYeNQHaEK?pid=Api&P=0&h=220") no-repeat center center fixed;
+    background-size: cover;
+    color: var(--text-main);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    background: var(--primary-color);
+}
+
+nav .logo {
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav .logo span {
+    color: var(--accent-color);
+    font-size: 20px;
+}
+
+nav .nav-links a {
+    color: black;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav .nav-links a:hover {
+    color: var(--accent-color);
+}
+
+header {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: var(--shadow-md);
+    margin: 20px;
+    text-align: center;
+    border: 1px solid var(--border-color);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header span {
+    color: var(--accent-color);
+    
+}
+
+header p {
+    color: var(--text-muted);
+    margin-top: 10px;
+}
+
+h2 {
+    margin: 20px;
+}
+
+p,
+li {
+    color: var(--text-muted);
+    margin-left: 10px;
+}
+
+#home {
+    text-align: center;
+    padding: 15px;
+    color: var(--text-muted);
+    margin-top: 105px;
+    font-size: 14px;
+}
+
+.contact,
+.add,
+.course {
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    flex-direction: column;
+    padding: 0;
+    margin-top: 50px;
+}
+
+.table-container {
+    width: 100%;
+    max-width: 900px;
+    background: var(--card-bg);
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    padding: 30px;
+    box-shadow: var(--shadow-md);
+}
+
+.contactTitle,
+.addTitle,
+.coursesTitle {
+    font-size: 24px;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    width: fit-content;
+    padding: 12px 30px;
+    border-radius: 12px;
+    margin: 0 auto 30px auto;
+}
+
+.styled-table {
+    width: 100%;
+    font-size: 16px;
+}
+
+.styled-table th {
+    color: var(--accent-color);
+    padding: 15px;
+    border-bottom: 2px solid var(--border-color);
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.styled-table td {
+    padding: 15px;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-main);
+}
+
+.styled-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+#course {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.add-container {
+    width: 100%;
+    max-width: 500px;
+    background: var(--card-bg);
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    padding: 40px;
+    box-shadow: var(--shadow-md);
+}
+
+.add-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    letter-spacing: 1px;
+}
+
+.add-container input,
+.add-container select,
+.add-container textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+.add-container input:focus,
+.add-container select:focus,
+.add-container textarea:focus {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.add-container textarea {
+    height: 100px;
+    resize: none;
+}
+
+.add-btn {
+    width: 100%;
+    padding: 14px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    letter-spacing: 1px;
+}
+
+.add-btn:hover {
+    background: var(--primary-hover);
+    transform:
+translateY(-2px);
+}
+
+select{
+    background-color: var(--card-bg);
+    color: white;
+    cursor: pointer;
+}
+
+select option {
+    background-color: #111827;
+}
+
+.contact-container {
+    width: 100%;
+    max-width: 500px;
+    background: var(--card-bg);
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    padding: 40px;
+    box-shadow: var(--shadow-md);
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    .nav-links {
+        margin-top: 10px;
+    }
+    header {
+        margin: 10px;
+        padding: 15px;
+    }
+    .table-container {
+        padding: 15px;
+        overflow-x: auto;
+        width: 90%;
+    }
+    .add-container {
+        width: 90%;
+    }
+    .contact-container {
+        width: 90%;
+    }
+    .styled-table {
+        font-size: 14px;
+    }
+}
